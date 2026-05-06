@@ -1,8 +1,28 @@
-# Full Observability Stack 🚀
+# 🚀 Full Observability Stack (Logs + Metrics + Tracing)
 
-This project includes:
-- Metrics (Prometheus)
+## 📌 Overview
+This project demonstrates a complete observability system using modern DevOps tools.
+
+## 🧰 Tech Stack
+- Prometheus (Metrics collection)
+- Grafana (Visualization)
+- Loki (Log aggregation)
+- Promtail (Log collector)
+- Tempo (Distributed tracing)
+- Node Exporter (System metrics)
+
+## 📊 Features
+- Real-time CPU & RAM monitoring
+- Centralized log aggregation
+- Dashboard visualization
+- Scalable monitoring architecture
+
+## 🖥️ Dashboard Preview
+- CPU Usage
+- RAM Usage
 - Logs (Loki)
-- Tracing (Tempo)
-- Visualization (Grafana)
-- Docker based setup
+
+## 🚀 Run Project
+
+```bash
+docker-compose up -d
